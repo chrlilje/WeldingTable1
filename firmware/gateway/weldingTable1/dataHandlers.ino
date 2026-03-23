@@ -29,8 +29,10 @@ void handleDataFromRPi() {
       long parsedValue = strtol(bufferPointer, &bufferPointer, 10);
 
       // Handle the various commands and set the variables
-      if (commandType == 'S') setStepperSpeed(parsedValue);
+      // if (commandType == 'S') setStepperSpeed(parsedValue); // stepperSpeed controlled directly from foot pedal
       if (commandType == 'A') setStepperAcceleration(parsedValue);
+      if (commandType == 'M') setStepperAcceleration(parsedValue);
+      
     } else {
       // Advance pointer to account for other chars
       bufferPointer++;

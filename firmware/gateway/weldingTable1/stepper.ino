@@ -30,6 +30,14 @@ void setStepperAcceleration(long value) {
   tableStepper.setAcceleration(stepperAcceleration);
 }
 
+void setStepperMaxSpeed(long value) {
+  // Here we should implement rails to guard against illegal max speed values
+  stepperMaxSpeed = value;
+  // Set the acceleration accelStepper will follow
+  tableStepper.setMaxSpeed(stepperMaxSpeed);
+}
+
+
 void handleStepper() {
   // Hard stop if the emergency stop is pressed???
   // Here we call the run function of the accelStepper library

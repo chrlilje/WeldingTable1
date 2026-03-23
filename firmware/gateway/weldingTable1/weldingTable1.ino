@@ -67,6 +67,7 @@ void loop() {
   handleDataFromRPi(); // Read incoming data from Rpi and set variables to the values
   handleDataFromPedal(); // Read incoming data from the Pedal and set variables accordingly
 
+
   // functions that run at timed interval
   messageToRpiTime();  // Construct message to send to the RPi from data variables
 }
