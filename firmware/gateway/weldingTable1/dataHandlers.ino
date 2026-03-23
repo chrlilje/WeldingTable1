@@ -40,6 +40,7 @@ void handleDataFromRPi() {
     if (millis() > dataParsingEndTime) {
       // Failsafe to always exit the parsing function after 100 ms
       fullLineFromRpiArrived = false;  //Ignore this data line and wait for next
+      // ???maybe also set index to 0?
       break;
     }
   }

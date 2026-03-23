@@ -20,7 +20,7 @@ void setup() {
   Serial1.begin(9600);
 
   // Set up the power pins for the Potentiometer
-  pinMode(potmeterPin, OUTPUT);
+  pinMode(potmeterPin, OUTPUT);  // Dette er en fejl. dEN SKAL VÆRE INPUT
 
   // Give the serial port a moment to stabilize
   // delay(500);

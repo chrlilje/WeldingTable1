@@ -4,6 +4,7 @@ unsigned long messageToRpiDelay = 400;
 
 void messageToRpiTime(){
   // Is it time to send a message?
+  // ??? Maybe implement immediate send if values have changed.
   if(millis() - lastTimeMessageToRpi >= messageToRpiDelay){
     if(fullLineToRpiReady == false){
       messageToRpi(); // Construct and send message
