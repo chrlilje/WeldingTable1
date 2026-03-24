@@ -53,6 +53,7 @@ float readAnalogValue(){
 void serialSendTimed(){
   // Send if it is time to send (millis has grown over timeToSend)
   if(millis() - sendTime > sendDelay || sendNow == true){
+    // ??? VI skal have deadzone fra 0-10 og bruge hele range fra 10-1023 oversat til 0-100
     float val = (float)((oldPotValue / 1023.0) * 100.0); // Change the value from 0-1023 to 0-100
 
     // ?? Maybe at some point make a "clamp to 0" below a certain value?
