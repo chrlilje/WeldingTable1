@@ -56,7 +56,8 @@ void loop() {
   // Function calls that need to happen evenry loop
 
   // ??? At some point we should implement a state machine, that handles if the Pi is unresponsive
-
+  // ??? We shall also handle if the foot pedal stop sending data
+  
   readSerialFromRPi(); // Read a char from the USB-serial port and write it to the dataFromRpiBuffer
   writeSerialToRPi(); // Write one char from the dataToRpiBuffer to the USB-serial port 
   readSerialFromPedal(); // read a char from the Pedal-serial port and write it to dataFromPedalBuffer
